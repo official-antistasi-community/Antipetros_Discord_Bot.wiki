@@ -10,9 +10,14 @@
 @AntiPetros add_word_reaction_instruction [name of instruction] [word to react to] "[exceptions]" [emojis]
 ```
 
-Exceptions are always wrapped in `"` and are a semi-colon `;` seperated list of `type`,`id` seperated by an colon.
+#### Parameters
 
-#### Possible types are:
+* __**name of instruction**__ = A name to identifiy the instruction in the future (*Wrap in `"` if the name contains spaces, but a name without spaces is better*)
+* __**word to react to**__ = A word or words to react to. The bot will react case-INsensitive. (*Wrap in `"` if contains spaces*)
+* __**exceptions**__ = Exceptions are always wrapped in `"` and are a semi-colon `;` seperated list of `type`,`id` seperated by an colon (*See [Possible Exception types](#Possible-Exception-types)*).
+* __**emojis**__ = The emojis to add to when triggered. You can do up to 20 emojis (*Discord reaction limit*). Seperate the emojis by a single space. The reactions will be added in the order they are in here.
+
+##### Possible Exception types
 
 - `user`
     --> do not trigger on message from the user with that id
@@ -49,6 +54,13 @@ This example would react with 🤮 and 👍 (in that order) to any mention of `a
 @AntiPetros add_exception_to_word_reaction_instruction [the name of the Instruction you want to modify] [type of exception] [id]
 ```
 
+#### Parameters
+
+* __**the name of the Instruction you want to modify**__ = The name you have given the Instruction when it was created (*Query all instructions with `@AntiPetros list_all_reaction_instructions`*)
+* __**type of exception**__ = see [Possible Exception types](#Possible-Exception-types)
+* __**id**__ = the id of the thing you want to except.
+
+
 #### Example
 
 ```css
@@ -56,3 +68,18 @@ This example would react with 🤮 and 👍 (in that order) to any mention of `a
 ```
 
 This would except me from the reaction as my id is `576522029470056450`.
+
+---
+
+### React on every Message in Channel
+
+
+```css
+@AntiPetros @AntiPetros add_channel_reaction_instruction [name of instruction] [channel id] [emojis]
+```
+
+#### Parameters
+
+* __**name of instruction**__ = A name to identifiy the instruction in the future (*Wrap in `"` if the name contains spaces, but a name without spaces is better*)
+* __**channel id**__ = Id of the channel, you want this applied to (*You can also use channel name, but this can be unpredictable and may add the instruction to a wrong channel*)
+* __**emojis**__ = The emojis to add to when triggered. You can do up to 20 emojis (*Discord reaction limit*). Seperate the emojis by a single space. The reactions will be added in the order they are in here.
