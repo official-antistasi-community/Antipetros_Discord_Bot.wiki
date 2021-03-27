@@ -11,7 +11,7 @@
 ```
 
 #### Parameters
-
+>>>
 * __**name of instruction**__ = A name to identifiy the instruction in the future (*Wrap in `"` if the name contains spaces, but a name without spaces is better*)
 * __**word to react to**__ = A word or words to react to. The bot will react case-INsensitive. (*Wrap in `"` if contains spaces*)
 * __**exceptions**__ = Exceptions are always wrapped in `"` and are a semi-colon `;` seperated list of `type`,`id` seperated by an colon (*See [Possible Exception types](#Possible-Exception-types)*).
