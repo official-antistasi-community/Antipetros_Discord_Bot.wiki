@@ -56,9 +56,9 @@
 
 #### Parameters
 
-* __**the name of the Instruction you want to modify**__ = The name you have given the Instruction when it was created (*Query all instructions with `@AntiPetros list_all_reaction_instructions`*)
-* __**type of exception**__ = see [Possible Exception types](#Possible-Exception-types)
-* __**id**__ = the id of the thing you want to except.
+> * __**the name of the Instruction you want to modify**__ = The name you have given the Instruction when it was created (*Query all instructions with `@AntiPetros list_all_reaction_instructions`*)
+> * __**type of exception**__ = see [Possible Exception types](#Possible-Exception-types)
+> * __**id**__ = the id of the thing you want to except.
 
 
 #### Example
@@ -67,7 +67,7 @@
 @AntiPetros add_exception_to_word_reaction_instruction test_instruction user 576522029470056450
 ```
 
-This would except me from the reaction as my id is `576522029470056450`.
+> This would except me from the reaction as my id is `576522029470056450`.
 
 ---
 
@@ -80,6 +80,6 @@ This would except me from the reaction as my id is `576522029470056450`.
 
 #### Parameters
 
-* __**name of instruction**__ = A name to identifiy the instruction in the future (*Wrap in `"` if the name contains spaces, but a name without spaces is better*)
-* __**channel id**__ = Id of the channel, you want this applied to (*You can also use channel name, but this can be unpredictable and may add the instruction to a wrong channel*)
-* __**emojis**__ = The emojis to add to when triggered. You can do up to 20 emojis (*Discord reaction limit*). Seperate the emojis by a single space. The reactions will be added in the order they are in here.
+> * __**name of instruction**__ = A name to identifiy the instruction in the future (*Wrap in `"` if the name contains spaces, but a name without spaces is better*)
+> * __**channel id**__ = Id of the channel, you want this applied to (*You can also use channel name, but this can be unpredictable and may add the instruction to a wrong channel*)
+> * __**emojis**__ = The emojis to add to when triggered. You can do up to 20 emojis (*Discord reaction limit*). Seperate the emojis by a single space. The reactions will be added in the order they are in here.
