@@ -10,15 +10,15 @@
 @AntiPetros add_word_reaction_instruction [name of instruction] [word to react to] "[exceptions]" [emojis]
 ```
 
-> #### Parameters
+#### Parameters
 
 > * __**name of instruction**__ = A name to identifiy the instruction in the future (*Wrap in `"` if the name contains spaces, but a name without spaces is better*)
 > * __**word to react to**__ = A word or words to react to. The bot will react case-INsensitive. (*Wrap in `"` if contains spaces*)
 > * __**exceptions**__ = Exceptions are always wrapped in `"` and are a semi-colon `;` seperated list of `type`,`id` seperated by an colon (*See [Possible Exception types](#Possible-Exception-types)*).
 > * __**emojis**__ = The emojis to add to when triggered. You can do up to 20 emojis (*Discord reaction limit*). Seperate the emojis by a single space. The reactions will be added in the order they are in here.
->
-> ##### Possible Exception types
->
+
+##### Possible Exception types
+
 > - `user`
 >    --> do not trigger on message from the user with that id
 >
@@ -30,9 +30,9 @@
 >
 > - `role`
 >     --> do not trigger for messages from users with that role.
->
-> #### EXAMPLE
->
+
+#### EXAMPLE
+
 > ```css
 > @AntiPetros add_word_reaction_instruction test_instruction antistasi "user,576522029470056450 ; channel,645930607683174401 ; category,820274917136269322 ; role,684643722335485999 ; role,509812769944502292 ; user,346595708180103170" 🤮 👍
 > ```
