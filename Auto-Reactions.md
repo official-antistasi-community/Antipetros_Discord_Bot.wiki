@@ -48,6 +48,47 @@
 > 5. Any user that has the Dev Team Lead (role role id is `509812769944502292`)
 > 6. also not for Bob Murphy (member id is `346595708180103170`)
 
+
+---
+
+### React on every Message in Channel
+
+
+```css
+@AntiPetros @AntiPetros add_channel_reaction_instruction [name of instruction] [channel id] [emojis]
+```
+
+#### Parameters
+
+> * __**name of instruction**__ = A name to identifiy the instruction in the future (*Wrap in `"` if the name contains spaces, but a name without spaces is better*)
+> * __**channel id**__ = Id of the channel, you want this applied to (*You can also use channel name, but this can be unpredictable and may add the instruction to a wrong channel*)
+> * __**emojis**__ = The emojis to add to when triggered. You can do up to 20 emojis (*Discord reaction limit*). Seperate the emojis by a single space. The reactions will be added in the order they are in here.
+
+
+---
+
+---
+
+## Remove Auto-Reaction
+
+### Remove Auto-Reaction Instruction
+
+```css
+@AntiPetros remove_reaction_instruction [the name of the Instruction you want to remove]
+```
+
+#### Parameters
+
+> * __**the name of the Instruction you want to remove**__ = The name you have given the Instruction when it was created (*Query all instructions with `@AntiPetros list_all_reaction_instructions`*)
+
+
+---
+
+---
+
+
+## Other Auto-Reaction Commands
+
 ### Add new Exeptions to existing Auto-Reaction Instructions
 
 ```css
@@ -69,17 +110,11 @@
 
 > This would except me from the reaction as my id is `576522029470056450`.
 
----
 
-### React on every Message in Channel
-
+### List all active Auto-Reaction Instructions
 
 ```css
-@AntiPetros @AntiPetros add_channel_reaction_instruction [name of instruction] [channel id] [emojis]
+@AntiPetros list_all_reaction_instructions
 ```
 
-#### Parameters
-
-> * __**name of instruction**__ = A name to identifiy the instruction in the future (*Wrap in `"` if the name contains spaces, but a name without spaces is better*)
-> * __**channel id**__ = Id of the channel, you want this applied to (*You can also use channel name, but this can be unpredictable and may add the instruction to a wrong channel*)
-> * __**emojis**__ = The emojis to add to when triggered. You can do up to 20 emojis (*Discord reaction limit*). Seperate the emojis by a single space. The reactions will be added in the order they are in here.
+> Shows all info for all current active Instructions
